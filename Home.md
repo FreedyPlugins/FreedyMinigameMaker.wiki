@@ -3,7 +3,7 @@ Welcome to the FreedyMinigameMaker wiki!
 
 미니게임 생성하는 방법:
 
-/fmg create <게임이름> <최대인원> <시작인원> <시작대기초> <종료대기초>
+> /fmg create <게임이름> <최대인원> <시작인원> <시작대기초> <종료대기초>
 
 
 
