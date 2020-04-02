@@ -100,7 +100,7 @@ FreedyMinigameMaker 위키
 
 `/fmg set <게임이름> addCmd start <명령줄>`
 
-참고: <명령줄> 입력란에는 공백을 {spc}으로 넣으세요
+참고: `<명령줄> 입력란에는 공백을 {spc}으로 넣으세요`
 
 
 
@@ -108,12 +108,12 @@ FreedyMinigameMaker 위키
 
 `/fmg set <게임이름> addCmd quit <명령줄>`
 
-참고: <명령줄> 입력란에는 공백을 {spc}으로 넣으세요
+참고: `<명령줄> 입력란에는 공백을 {spc}으로 넣으세요`
 
 
 미니게임중 나타는 메새지를 수정하는 방법:
 
-/fmg set <게임이름> msg <join|quit|start|end|noWinnerEndMsg|redWinEnd|blueWinEnd|beZombie|startTimer|endTimer> <메새지>
+`/fmg set <게임이름> msg <join|quit|start|end|noWinnerEndMsg|redWinEnd|blueWinEnd|beZombie|startTimer|endTimer> <메새지>`
 
 
 
