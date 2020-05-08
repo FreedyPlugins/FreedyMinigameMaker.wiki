@@ -14,13 +14,13 @@ FreedyMinigameMaker 위키
 
 미니게임 참여하는 방법:
 
-`/fmg join [게임이름]`
+`/fmg join <게임이름>`
 
 
 
 미니게임 퇴장하는 방법:
 
-`/fmg quit <게임이름>`
+`/fmg quit`
 
 
 
