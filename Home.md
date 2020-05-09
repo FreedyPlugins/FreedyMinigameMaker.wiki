@@ -1,5 +1,7 @@
 FreedyMinigameMaker 위키
 
+/fmg <join|quit|create|remove|set|list|reload> ...
+
 미니게임 생성하는 방법:
 
 `/fmg create <게임이름> <최대인원> <시작인원> <시작대기초> <종료대기초>`
@@ -14,7 +16,7 @@ FreedyMinigameMaker 위키
 
 미니게임 참여하는 방법:
 
-`/fmg join <게임이름>`
+`/fmg join <게임이름> [플레이어]`
 
 
 
@@ -28,11 +30,14 @@ FreedyMinigameMaker 위키
 
 `/fmg list`
 
+config.yml 리로드하는 방법:
+`/fmg reload`
+
 
 
 미니게임을 설정하는 방법:
 
-`/fmg set <게임이름> <start|end|addBlock|gameType|teamMode|maxHealth|timePerPlayer|addCmd|msg> ...`
+`/fmg set <게임이름> <wait|start|end|addBlock|addDropItem|gameType|teamMode|maxHealth|startGameMode|quitGameMode|timePerPlayer|worldBoarder|scoreBoard|addCmd|msg> ...`
 
 
 
