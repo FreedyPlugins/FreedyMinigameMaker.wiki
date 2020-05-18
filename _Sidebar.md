@@ -1,4 +1,4 @@
-**목차**
+## **사이트맵**
 
 ***
 ### [**메인화면(클릭)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki)
