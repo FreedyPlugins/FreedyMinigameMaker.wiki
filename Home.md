@@ -1,6 +1,6 @@
 # 프리디미니게임메이커 자습서
 
-## 미니게임 만드는 명령어들
+## 미니게임을 설정하는 명령어들
 
 > /fmg <join|quit|create|remove|set|list|reload> ...
 
@@ -42,7 +42,7 @@ config.yml 리로드하는 방법:
 
 미니게임을 설정하는 방법:
 
-`/fmg set <게임이름> <wait|start|end|addBlock|addDropItem|gameType|teamMode|maxHealth|startGameMode|quitGameMode|timePerPlayer|worldBoarder|scoreBoard|addCmd|msg> ...`
+> /fmg set <게임이름> <wait|start|end|addBlock|addDropItem|gameType|teamMode|maxHealth|startGameMode|quitGameMode|timePerPlayer|worldBoarder|scoreBoard|addCmd|msg> ...
 
 
 
