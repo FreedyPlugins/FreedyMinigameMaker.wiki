@@ -1,6 +1,11 @@
-FreedyMinigameMaker 위키
+# FreedyMinigameMaker 위키
 
-/fmg <join|quit|create|remove|set|list|reload> ...
+## 미니게임 만드는 명령어들
+
+`/fmg <join|quit|create|remove|set|list|reload> ...`
+
+
+
 
 미니게임 생성하는 방법:
 
