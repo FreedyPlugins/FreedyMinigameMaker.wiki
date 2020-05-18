@@ -9,7 +9,7 @@
 걱정마세요, 이 플러그인이 모든 것을 도와드릴 겁니다. 예시 구문을 한번 볼까요? 이것은 저의 config.yml 입니다.
 ```yaml
     conStartCmd:
-    - fut {player} setData topic {random(전구, 지우개, 연필, 시계, 식물, 강아지, 고양이, 침대, 창문, 아침햇살, 피아노)}
+    - fut {player} setData topic {random(전구, 지우개, 연필, 시계)}
     - fut {player} sendTitle game 20 60 20 주제는 {data(topic)} 입니다
 ```
 
