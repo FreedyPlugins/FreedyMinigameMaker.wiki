@@ -2,7 +2,7 @@
 
 ## 미니게임 만드는 명령어들
 
-`/fmg <join|quit|create|remove|set|list|reload> ...`
+> /fmg <join|quit|create|remove|set|list|reload> ...
 
 
 
