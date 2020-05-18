@@ -39,78 +39,72 @@
 `/fmg reload`
 
 
-
-
-> /fmg set <게임이름> <wait|start|end|addBlock|addDropItem|gameType|teamMode|maxHealth|startGameMode|quitGameMode|timePerPlayer|worldBoarder|scoreBoard|addCmd|msg> ...
-
-
-
-모든 플레이어들의 미니게임 대기 위치를 설정하는 방법
+### 모든 플레이어들의 미니게임 대기 위치를 설정하는 방법
 `/fmg set <게임이름> wait`
 
 
 
-모든 플레이어들의 미니게임 시작 위치를 설정하는 방법
+### 모든 플레이어들의 미니게임 시작 위치를 설정하는 방법
 
 `/fmg set <게임이름> start`
 
 
 
-레드팀의 플레이어들의 미니게임 시작 위치를 설정하는 방법
+### 레드팀의 플레이어들의 미니게임 시작 위치를 설정하는 방법
 
 `/fmg set <게임이름> start red`
 
 
 
-블루팀의 플레이어들의 미니게임 시작 위치를 설정하는 방법
+### 블루팀의 플레이어들의 미니게임 시작 위치를 설정하는 방법
 
 `/fmg set <게임이름> start blue`
 
 
 
-미니게임의 종료 위치를 설정하는 방법:
+### 미니게임의 종료 위치를 설정하는 방법:
 
 `/fmg set <게임이름> end`
 
 
 
-미니게임의 종류를 설정하는 방법:
+### 미니게임의 종류를 설정하는 방법:
 
 `/fmg set <게임이름> gameType <hideAndSeek|zombieMode>`
 
 
 
-미니게임의 팀 시스템 도입 여부를 설정하는 방법:
+### 미니게임의 팀 시스템 도입 여부를 설정하는 방법:
 
 `/fmg set <게임이름> teamMode <true|false>`
 
 
 
-시작할 때 모든 플레이어들의 최대 생명력을 설정하는 방법:
+### 시작할 때 모든 플레이어들의 최대 생명력을 설정하는 방법:
 
 `/fmg set <게임이름>  maxHealth <체력>`
 
 
 
-시작할 때 블루팀의 플레이어들의 최대 생명력을 설정하는 방법:
+### 시작할 때 블루팀의 플레이어들의 최대 생명력을 설정하는 방법:
 
 `/fmg set <게임이름> maxHealth <체력> blue`
 
 
 
-시작할 때 레드팀의 플레이어들의 최대 생명력을 설정하는 방법:
+### 시작할 때 레드팀의 플레이어들의 최대 생명력을 설정하는 방법:
 
 `/fmg set <게임이름> maxHealth <체력> red`
 
 
 
-미니게임 종료 타이머의 양을 플레이 중인 플레이어 인원에 비례하여 설정하는 방법:
+### 미니게임 종료 타이머의 양을 플레이 중인 플레이어 인원에 비례하여 설정하는 방법:
 
 `/fmg set <게임이름> timePerPlayer <플레이어수의비례한죵료타이머배수>`
 
 
 
-미니게임이 시작할 때 콘솔에서 실행할 명령어를 추가하는 방법:
+### 미니게임이 시작할 때 콘솔에서 실행할 명령어를 추가하는 방법:
 
 `/fmg set <게임이름> addCmd start <명령줄>`
 
@@ -118,14 +112,14 @@
 
 
 
-플레이어가 미니게임에서 나갈 때 콘솔에서 실행할 명령어를 추가하는 방법:
+### 플레이어가 미니게임에서 나갈 때 콘솔에서 실행할 명령어를 추가하는 방법:
 
 `/fmg set <게임이름> addCmd quit <명령줄>`
 
 참고: `<명령줄> 입력란에는 공백을 {spc}으로 넣으세요`
 
 
-미니게임중 나타는 메새지를 수정하는 방법:
+### 미니게임중 나타는 메새지를 수정하는 방법:
 
 `/fmg set <게임이름> msg <join|quit|start|end|noWinnerEndMsg|redWinEnd|blueWinEnd|beZombie|startTimer|endTimer> <메새지>`
 
