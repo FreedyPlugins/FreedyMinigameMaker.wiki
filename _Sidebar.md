@@ -3,7 +3,7 @@
 ***
 [**메인화면(클릭)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki)
 ***
-[**초보자 도움말(클릭)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/%EC%B4%88%EB%B3%B4%EC%9E%90-%EB%8F%84%EC%9B%80%EB%A7%90)
+[**시작하세요(클릭)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/%EC%B4%88%EB%B3%B4%EC%9E%90-%EB%8F%84%EC%9B%80%EB%A7%90)
 ***
 [**구문(클릭)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/%EA%B5%AC%EB%AC%B8)
 ***
