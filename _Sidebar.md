@@ -1,7 +1,7 @@
 **목차**
 
 ***
-[**메인화면**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki)
+[**>> 메인화면** <<](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki)
 ***
 [**초보자 도움말**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/%EC%B4%88%EB%B3%B4%EC%9E%90-%EB%8F%84%EC%9B%80%EB%A7%90)
 ***
