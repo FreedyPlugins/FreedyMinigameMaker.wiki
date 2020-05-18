@@ -7,40 +7,39 @@
 
 
 
-미니게임 생성하는 방법:
+### 미니게임 생성하는 방법:
 
 `/fmg create <게임이름> <최대인원> <시작인원> <시작대기초> <종료대기초>`
 
 
 
-미니게임 삭제하는 방법:
+### 미니게임 삭제하는 방법:
 
 `/fmg remove <게임이름>`
 
 
 
-미니게임 참여하는 방법:
+### 미니게임 참여하는 방법:
 
 `/fmg join <게임이름> [플레이어]`
 
 
 
-미니게임 퇴장하는 방법:
+### 미니게임 퇴장하는 방법:
 
 `/fmg quit`
 
 
 
-미니게임 목록 보는 방법:
+### 미니게임 목록 보는 방법:
 
 `/fmg list`
 
-config.yml 리로드하는 방법:
+### config.yml 리로드하는 방법:
 `/fmg reload`
 
 
 
-미니게임을 설정하는 방법:
 
 > /fmg set <게임이름> <wait|start|end|addBlock|addDropItem|gameType|teamMode|maxHealth|startGameMode|quitGameMode|timePerPlayer|worldBoarder|scoreBoard|addCmd|msg> ...
 
