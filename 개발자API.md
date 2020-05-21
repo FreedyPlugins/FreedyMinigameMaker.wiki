@@ -1,3 +1,14 @@
+## 디펜덴시
+        <dependency>
+            <groupId>Freedy</groupId>
+            <artifactId>FreedyMinigameMaker</artifactId>
+            <version>버전</version>
+            <scope>system</scope>
+        </dependency>
+
+
+
+## 예시
 ```java
 package freedy.learnspigot.events;
 
