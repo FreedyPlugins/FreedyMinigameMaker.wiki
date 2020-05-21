@@ -1,11 +1,12 @@
 ## 디펜덴시
+```xml
         <dependency>
             <groupId>Freedy</groupId>
             <artifactId>FreedyMinigameMaker</artifactId>
             <version>버전</version>
             <scope>system</scope>
         </dependency>
-
+```
 
 
 ## 예시
