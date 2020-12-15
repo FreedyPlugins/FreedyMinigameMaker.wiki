@@ -13,5 +13,5 @@
 
 ### [**예시(클릭)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/%EC%98%88%EC%8B%9C)
 
-### [**개발자 API(클릭)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90API)
+### [**개발자용 API(클릭)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90API)
 ***
