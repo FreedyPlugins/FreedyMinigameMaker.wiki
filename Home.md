@@ -20,7 +20,7 @@
 > 그리고 더 많은 기능들 ...
 
 ## 다운로드 
-##### [>> 다운로드링크 <<](https://freedyplugins.github.io/FreedyMinigameMaker/)
+##### [>> 다운로드링크 <<](https://github.com/FreedyPlugins/FreedyMinigameMaker/releases/latest/download/FreedyMinigameMaker.jar)
 
 ## 호환성
 이 플러그인은 마인크래프트 버전 1.12.2 에서 가능합니다. 최신버전에서도 가능하게 만들었지만 작동이 안될 수도 있습니다. 
