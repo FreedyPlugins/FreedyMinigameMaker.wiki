@@ -5,7 +5,7 @@
 
 ### [**시작하세요(클릭)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/%EC%B4%88%EB%B3%B4%EC%9E%90-%EB%8F%84%EC%9B%80%EB%A7%90)
 
-### [**데이타 함수(클릭)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/%EA%B5%AC%EB%AC%B8)
+### [**데이타 함수(클릭)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/데이타-함수)
 
 ### [**유틸리티 명령어(클릭)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B0-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%93%A4)
 
