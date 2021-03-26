@@ -1,39 +1,39 @@
-# 프리디미니게임메이커 자습서
+# FreedyMiniGameMaker Tutorial
 
-## 환영합니다
-이 플러그인은 미니게임이 돌아가는데에 주요한 메커니즘을 제공하고 여러가지 기능들이 있습니다. 
-또한, 플러그인 기능 제안이나 오류 제보를 받습니다. 문의해주세요.
+## Welcome aboard.
+This plugin provides a major mechanism for minigame rotation and has many functions. 
+It also receives plugin feature suggestions or error reports. Please contact us.
 
-## 지원되는 기능
-> 커스텀 GUi 메뉴, 커스텀 키트, 커스텀 월드보더, 커스텀 위치 저장 
+## Supported Features
+> Save custom GUI menu, custom kit, custom worldborder, custom location 
 
-> 메세지, 타이틀, 사운드 보내기 
+> Send message, title, and sound 
 
-> 미니게임 커맨드의 다양한 구문 지원
+> Support for a variety of syntax for minigame commands
 
-> 미니게임의 타이머 기능 지원
+> Support for timer functionality in mini-games
 
-> 미니게임 데이타, 플레이어 데이타 미니게임 변수 지원
+> Supports minigame data, player data minigame variables
 
-> 수학 연산 지원
+> Math computation support
 
-> 그리고 더 많은 기능들 ...
+And more functions...
 
-## 다운로드 
-##### [>> 다운로드링크 <<](https://github.com/FreedyPlugins/FreedyMinigameMaker/releases/latest/download/FreedyMinigameMaker.jar)
+## Download
+##### [>> Download Link <<](https://github.com/FreedyPlugins/FreedyMinigameMaker/releases/latest/download/FreedyMinigameMaker.jar)
 
-## 호환성
-이 플러그인은 마인크래프트 버전 1.16.4 에서 가능합니다. 하위버전도 가능하게 만들었지만 작동이 안될 수도 있습니다. 
-만약 작동이 되지 않는다면 개발자에게 알려주세요. 제가 고칠게요.
+## Compatibility
+This plugin is designed to run on 1.16.4 and 1.12.2. Other versions probably work, but are not supported.
+This plugin is designed to run on Spigot and Paper. Other server types probably work, but are not supported.
 
-## 개발자 연락하기
-언제든지 이 플러그인에 관한 이야기라면, 연락하는 것에 부담갖지 마세요.
-- 카카오톡: Bruce0203
-- 디스코드: 종원#6938
+## Contact Developer
+If you're talking about this plugin at any time, don't feel pressured to contact me.
+- KakaoTalk: Bruce0203
+- Discord: 종원#6938
 
-## 이용약관
-- 플러그인의 소스를 수정해서 사용 가능합니다.
+## Terms and Conditions
+- Can be used by modifying the source of the plugin.
 
-- 이 플러그인을 판매, 재배포 할 수 없습니다.
+- This plugin cannot be sold or redistributed.
 
-- 개발자는 이 이 이 플러그인이 초래할 수있는 손상에 대해 법적 책임을지지 않습니다.
+- Developers are not legally responsible for any damage this plugin may cause.
