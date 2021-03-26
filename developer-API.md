@@ -1,4 +1,4 @@
-## 디펜덴시
+
 ```xml
         <dependency>
             <groupId>Freedy</groupId>
@@ -9,7 +9,6 @@
 ```
 
 
-## 예시
 ```java
 package freedy.learnspigot.events;
 
