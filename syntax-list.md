@@ -1,4 +1,3 @@
-## syntax list
 
 ### `{allPlayer}`
 Substitute the names of all players participating in the minigame.
