@@ -1,3 +1,10 @@
+
+## Preparing a mini game
+
+Minigames require at least one player to play.
+Minigames with no players are automatically deactivated.
+
+
 ## GUI inventory
 
 `/fmg inv create <invName> <9|18|27|36|45|54> <title>`
