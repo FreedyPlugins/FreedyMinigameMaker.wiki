@@ -70,8 +70,8 @@ Executed when a player participating in a mini-game takes damage from a projecti
 `{projectileType} {projectileName} {projectileUuid} {entityName} {entityType} {blockType} {blockX} {blockY} {blockZ} {blockFace}`
 Fired when the projectile hits an entity or block.
 
-## `itemHeldCmd` `
-{newSlot} {previousSlot}`
+## `itemHeldCmd` 
+`{newSlot} {previousSlot}`
 Fired when the player changes the 9-space hotbar slot.
 
 ## `swapHandCmd` 
