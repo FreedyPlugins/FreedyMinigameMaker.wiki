@@ -1,5 +1,5 @@
 ## example config
-```
+```yaml
 miniGames:
   example:
     maxPlayers: 20 #max players
@@ -7,7 +7,7 @@ miniGames:
     waitForStartTime: 0 # Dash period to start in ticks (1 tick=0.05 sec, 20 tick=1 sec)
     conStartCmd: #game start event command bundle
     -fut {player} sendMsg game START! #START! Send message to players in minigames
-    -fut {allPlayer} do teleport # Execute the teleport command bundle with each player's name once as many as mini game players.
+    -fut {allPlayer} do teleport 
     -fut {player} gameMode game ADVENTURE # Changes the game mode of mini-game players to adventure.
     -fut {player} health game 20 #Recovers health for mini-game players
     -fut {player} food game 20 #minigame player hunger recovery
