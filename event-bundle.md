@@ -1,10 +1,10 @@
-`preJoinCmd`
+## `preJoinCmd`
 Fired just before the player joins the minigame.
 
-`joinCmd`
+## `joinCmd`
 Fired when the player joins a minigame.
 
-`preQuitCmd`
+## `preQuitCmd`
 Fired just before the player leaves the minigame.
 
 `quitCmd`
