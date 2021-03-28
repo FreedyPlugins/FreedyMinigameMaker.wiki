@@ -1,4 +1,4 @@
-## **사이트맵**
+## **site map**
 
 ***
 ### [**Home(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki)
