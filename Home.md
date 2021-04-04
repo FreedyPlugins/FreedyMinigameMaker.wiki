@@ -13,8 +13,6 @@
 
 ### [**example(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/example)
 
-### [**developer api(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/developer-API)
-
 ***
 
 ## Welcome.
