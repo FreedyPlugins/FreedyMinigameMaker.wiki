@@ -1,7 +1,5 @@
 # FreedyMinigameMaker Tutorial
 
-## **site map**
-
 ***
 ### [**Home(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki)
 
