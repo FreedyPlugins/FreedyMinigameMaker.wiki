@@ -22,6 +22,7 @@ If you're talking about this plugin at any time, don't feel pressured to contact
 
 ## Communities and Related Sites
 https://www.spigotmc.org/resources/freedyminigamemaker.86962/
+
 https://www.youtube.com/watch?v=kwH8rqHo4Oc
 
 - This plugin cannot be sold or redistributed.
