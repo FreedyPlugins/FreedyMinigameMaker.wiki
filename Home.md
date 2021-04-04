@@ -1,7 +1,5 @@
 # FreedyMinigameMaker Tutorial
 
-### [ Download ](https://github.com/FreedyPlugins/FreedyMinigameMaker/releases/latest/download/FreedyMinigameMaker.jar)
-
 ## Welcome.
 Go through the site map on the right.
 
