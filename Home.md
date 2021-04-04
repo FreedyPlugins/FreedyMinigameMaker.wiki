@@ -1,4 +1,4 @@
-# FreedyMiniGameMaker Tutorial
+# FreedyMinigameMaker Tutorial
 
 ## **site map**
 
