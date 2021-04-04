@@ -6,8 +6,8 @@
 Go through the site map on the right.
 
 ## Supported Features
-Plugin that help you make minigames easier.
-Minigames are played by executing minigame commands using each minigame event
+Plugin that help you make minigames **easier**.
+Minigames are **played by executing minigame commands** using **each minigame event**
 Mini game commands include custom GUI menus, custom kits, custom items, storage of custom locations, message, title, sound sending, minigame timer support, minigame data, player data minigame variable support, math operation support, and more.
 
 ## Compatibility
