@@ -20,11 +20,11 @@ If you're talking about this plugin at any time, don't feel pressured to contact
 ## Terms and Conditions
 - Can be used by modifying the source of the plugin.
 
+- This plugin cannot be sold or redistributed.
+
+- Developers are not legally responsible for any damage this plugin may cause.
+
 ## Communities and Related Sites
 https://www.spigotmc.org/resources/freedyminigamemaker.86962/
 
 https://www.youtube.com/watch?v=kwH8rqHo4Oc
-
-- This plugin cannot be sold or redistributed.
-
-- Developers are not legally responsible for any damage this plugin may cause.
