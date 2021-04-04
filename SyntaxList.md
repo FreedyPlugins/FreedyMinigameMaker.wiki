@@ -140,8 +140,8 @@ Replace Uuid's entity type
 ### `{topLoc(world, 10, 5, -1)}`
 Replace the block coordinate at the highest position among the y coordinates of the block in the above coordinates.
 
-### `{contain(ㅁ, ㄱ, ㄴ, ㄷ, ㄹ, ㅁ)}`
-Substitutes for ㅁ among ㄱ, ㄴ, ㄷ, ㄹ, ㅁ
+### `{contain(E, A, B, C, D, E)}`
+Substitutes for E among A, B, C, D, E
 
 ### `{softContain(e, Hello, My name is Bruce)}`
 Replaces "Hello, My name is Bruce" with English e
