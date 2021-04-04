@@ -1,12 +1,12 @@
 ***
 ### [**Home(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki)
 
-### [**commands(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/commands)
+### [**Command(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/Command)
 
-### [**event bundle(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/event-bundle)
+### [**EventBundle(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/EventBundle)
 
-### [**syntax list(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/syntax-list)
+### [**SyntaxList(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/SyntaxList)
 
-### [**example(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/example)
+### [**Example(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/Example)
 
 ***
