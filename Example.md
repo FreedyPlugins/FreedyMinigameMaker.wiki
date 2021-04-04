@@ -2,21 +2,18 @@
 ```yaml
 miniGames:
   example:
-    maxPlayers: 20 #max players
-    maxStartPlayers: 1 #game start number
-    waitForStartTime: 0 # Dash period to start in ticks (1 tick=0.05 sec, 20 tick=1 sec)
-    conStartCmd: #game start event command bundle
-    -fut {player} sendMsg game START! #START! Send message to players in minigames
+    maxPlayers: 20 
+    maxStartPlayers: 1 
+    waitForStartTime: 0 
+    conStartCmd: 
+    -fut {player} sendMsg game START! 
     -fut {allPlayer} do teleport 
-    -fut {player} gameMode game ADVENTURE # Changes the game mode of mini-game players to adventure.
-    -fut {player} health game 20 #Recovers health for mini-game players
-    -fut {player} food game 20 #minigame player hunger recovery
+    -fut {player} gameMode game ADVENTURE 
+    -fut {player} health game 20 
+    -fut {player} food game 20 
     -fut {allPlayer} kit FIGHT
-    teleportCmd: #teleport command bundle
-    -fut {player} teleport private {game} {playerIndex} #player number
+    teleportCmd: 
+    -fut {player} teleport private {game} {playerIndex} 
 gameList:
 -example
-#A command bundle is a collection of several mini-game commands under one name.
-# {playerIndex} gets the player's number from the list of players who participated in the mini-game.
-It doesn't start at #1, it starts at 0. When a player enters a minigame and the player list changes, the player number may change.
 ```
