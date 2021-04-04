@@ -123,7 +123,7 @@ Fires when a boat or cart in a player participating in a minigame collides with 
 
 ## `<Commandbundlename>Cmd` 
 `{custom function}`
-`/fut <minigame player> do command bundle custom function 1, value 1, custom function 2, value 2 ...`
+`/fut <minigamePlayer> do commandBundleName customFunction1, value1, customFunction2, value2 ...`
 It is executed through the do run command.
 
 ## `<invName>ClickCmd` 
