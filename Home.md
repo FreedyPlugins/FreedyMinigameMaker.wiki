@@ -1,5 +1,7 @@
 # FreedyMinigameMaker Tutorial
 
+### [>> Download Link <<](https://github.com/FreedyPlugins/FreedyMinigameMaker/releases/latest/download/FreedyMinigameMaker.jar)
+
 ***
 ### [**Home(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki)
 
@@ -23,9 +25,6 @@ It also receives plugin feature suggestions or error reports. Please contact us.
 Plugin that help you make minigames easier.
 Minigames are played by executing minigame commands using each minigame event
 Mini game commands include custom GUI menus, custom kits, custom items, storage of custom locations, message, title, sound sending, minigame timer support, minigame data, player data minigame variable support, math operation support, and more.
-
-## Download
-### [>> Download Link <<](https://github.com/FreedyPlugins/FreedyMinigameMaker/releases/latest/download/FreedyMinigameMaker.jar)
 
 ## Compatibility
 This plugin is designed to run on 1.16.4 and 1.12.2. Other versions probably work, but are not supported.
