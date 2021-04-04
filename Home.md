@@ -2,22 +2,8 @@
 
 ### [>> Download Link <<](https://github.com/FreedyPlugins/FreedyMinigameMaker/releases/latest/download/FreedyMinigameMaker.jar)
 
-***
-### [**Home(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki)
-
-### [**commands(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/commands)
-
-### [**event bundle(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/event-bundle)
-
-### [**syntax list(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/syntax-list)
-
-### [**example(Click)**](https://github.com/FreedyPlugins/FreedyMinigameMaker/wiki/example)
-
-***
-
 ## Welcome.
-This plugin provides a major mechanism for minigame rotation and has many functions. 
-It also receives plugin feature suggestions or error reports. Please contact us.
+It also receives plugin feature suggestions or error reports. Please contact us. Go through the site map on the right.
 
 ## Supported Features
 Plugin that help you make minigames easier.
