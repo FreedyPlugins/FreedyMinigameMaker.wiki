@@ -17,7 +17,7 @@
 
 ***
 
-## Welcome aboard.
+## Welcome.
 This plugin provides a major mechanism for minigame rotation and has many functions. 
 It also receives plugin feature suggestions or error reports. Please contact us.
 
