@@ -22,19 +22,9 @@ This plugin provides a major mechanism for minigame rotation and has many functi
 It also receives plugin feature suggestions or error reports. Please contact us.
 
 ## Supported Features
-> Save custom GUI menu, custom kit, custom worldborder, custom location 
-
-> Send message, title, and sound 
-
-> Support for a variety of syntax for minigame commands
-
-> Support for timer functionality in mini-games
-
-> Supports minigame data, player data minigame variables
-
-> Math computation support
-
-And more functions...
+Plugin that help you make minigames easier.
+Minigames are played by executing minigame commands using each minigame event
+Mini game commands include custom GUI menus, custom kits, custom items, storage of custom locations, message, title, sound sending, minigame timer support, minigame data, player data minigame variable support, math operation support, and more.
 
 ## Download
 ##### [>> Download Link <<](https://github.com/FreedyPlugins/FreedyMinigameMaker/releases/latest/download/FreedyMinigameMaker.jar)
