@@ -3,7 +3,7 @@
 ### [>> Download Link <<](https://github.com/FreedyPlugins/FreedyMinigameMaker/releases/latest/download/FreedyMinigameMaker.jar)
 
 ## Welcome.
-It also receives plugin feature suggestions or error reports. Please contact us. Go through the site map on the right.
+I receive plugin feature suggestions or error reports. Please contact us. Go through the site map on the right.
 
 ## Supported Features
 Plugin that help you make minigames easier.
