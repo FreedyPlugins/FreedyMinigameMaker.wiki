@@ -93,7 +93,7 @@ This command sets the player's hunger.
 `/fut <player> addPotion private SPEED 55555 1`
 This command gives the player an infinite speed of 1.
 
-`/fut <player> removePotion private`
+`/fut <player> removePotion `
 This command removes all potions applied to the player.
 
 `/fut <player> closeGui`
