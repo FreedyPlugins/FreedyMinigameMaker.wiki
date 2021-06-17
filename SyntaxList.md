@@ -155,7 +155,7 @@ Replace the code of the block at the coordinates above
 ### `{playerList(default)}`
 Prints all player names in the minigame. If all is not the default, all online player names are replaced.
 
-### '{add(four, one, two, three)}`
+### `{add(four, one, two, three)}`
 Prints a list of four, two, and three.
 
 ### `{remove(one, one, two, three)}`
